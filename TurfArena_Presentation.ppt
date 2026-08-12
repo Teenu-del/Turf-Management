@@ -1,0 +1,95 @@
+<html xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:p="urn:schemas-microsoft-com:office:powerpoint"
+xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="ProgId" content="PowerPoint.Slide">
+<meta name="Generator" content="Microsoft PowerPoint 15">
+<title>TurfArena Presentation</title>
+<style>
+  body { font-family: Arial, Helvetica, sans-serif; background-color: #0f172a; color: #ffffff; margin: 0; padding: 20px; }
+  .slide { background-color: #1e293b; border: 2px solid #334155; border-radius: 12px; padding: 40px; margin-bottom: 40px; page-break-after: always; }
+  h1 { color: #10b981; font-size: 32px; margin-bottom: 10px; font-weight: bold; }
+  h2 { color: #94a3b8; font-size: 20px; margin-top: 0; margin-bottom: 25px; border-bottom: 2px solid #334155; padding-bottom: 12px; }
+  ul { line-height: 2.0; font-size: 18px; color: #f1f5f9; padding-left: 25px; }
+  li { margin-bottom: 16px; }
+  .badge { background-color: #064e3b; color: #34d399; padding: 4px 12px; border-radius: 20px; font-size: 14px; font-weight: bold; display: inline-block; margin-bottom: 15px; }
+  .img-container { margin-top: 25px; text-align: center; }
+  .img-container img { max-width: 90%; height: auto; border-radius: 12px; border: 2px solid #334155; box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
+  .footer { font-size: 14px; color: #64748b; margin-top: 30px; text-align: right; font-weight: bold; }
+</style>
+</head>
+<body>
+
+  <!-- Slide 1 -->
+  <div class="slide">
+    <span class="badge">SYSTEM OVERVIEW</span>
+    <h1>Slide 1: What is TurfArena?</h1>
+    <h2>Automated WhatsApp Chatbot & Turf Management System</h2>
+    <ul>
+      <li><b>All-in-One Turf System:</b> Manages ground slot bookings, player registration, match scorecards, and turf revenue.</li>
+      <li><b>WhatsApp Chat Interface:</b> Players and turf owners book grounds directly in WhatsApp chat without downloading extra apps.</li>
+      <li><b>Multi-Sport Support:</b> Built specifically for Cricket and Football matches.</li>
+    </ul>
+    <div class="footer">TurfArena Presentation • Slide 1 of 5</div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="slide">
+    <span class="badge">PROBLEMS SOLVED</span>
+    <h1>Slide 2: Common Problems Solved</h1>
+    <h2>Eliminating Daily Operational Friction</h2>
+    <ul>
+      <li><b>Endless Calls & Messages:</b> Turf owners waste hours answering repeated calls asking "Is Sunday morning free?". TurfArena automates replies 24/7.</li>
+      <li><b>Unbalanced Matches:</b> Friends pick teams randomly, resulting in 10-0 blowouts. TurfArena splits players evenly 50/50 by skill level.</li>
+      <li><b>Payment Friction:</b> Group organizers struggle to collect rent from 10–14 players. TurfArena tracks who has PAID and who is PENDING.</li>
+      <li><b>Fake Skill Ratings:</b> Players self-declare skill levels. TurfArena pulls real stats directly from CricHeroes and FootyStats.</li>
+    </ul>
+    <div class="footer">TurfArena Presentation • Slide 2 of 5</div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="slide">
+    <span class="badge">CORE FEATURES & OUTPUT</span>
+    <h1>Slide 3: Main Features & WhatsApp Chatbot Output</h1>
+    <h2>Core System Workflows & Chat Interface</h2>
+    <ul>
+      <li><b>WhatsApp Chatbot Engine:</b> Send "HI" on WhatsApp to view available slots, book grounds, and get instant confirmation.</li>
+      <li><b>Verified Player Stats Sync:</b> Pulls real CricHeroes (Cricket) and FootyStats (Football) data to calculate exact player ratings.</li>
+      <li><b>50/50 Smart Team Balancer:</b> Automatically creates equal teams (Team A vs Team B) balancing player roles and ratings.</li>
+      <li><b>Auto Cost Split & Payment Badges:</b> Divides slot cost per player, shows green PAID and red PENDING badges, and sends automatic reminders.</li>
+    </ul>
+    <div class="img-container">
+      <img src="whatsapp_bot_chat.jpg" alt="WhatsApp Chatbot Output Interface">
+    </div>
+    <div class="footer">TurfArena Presentation • Slide 3 of 5</div>
+  </div>
+
+  <!-- Slide 4 -->
+  <div class="slide">
+    <span class="badge">BENEFITS</span>
+    <h1>Slide 4: Turf Owner & Player Benefits</h1>
+    <h2>Delivering Clear Value to All Stakeholders</h2>
+    <ul>
+      <li><b>Turf Owners & Managers:</b> Zero missed bookings during peak hours, automated slot availability updates, and income analytics.</li>
+      <li><b>Players & Team Captains:</b> Book in 10 seconds via WhatsApp, enjoy fair competitive matches every time, and track share payments easily.</li>
+    </ul>
+    <div class="footer">TurfArena Presentation • Slide 4 of 5</div>
+  </div>
+
+  <!-- Slide 5 -->
+  <div class="slide">
+    <span class="badge">FUTURE ROADMAP</span>
+    <h1>Slide 5: Future Expansion Roadmap</h1>
+    <h2>Next Steps for Platform Growth</h2>
+    <ul>
+      <li><b>UPI Payment Webhooks:</b> Auto-verify payments instantly via UPI payment QR code scanning.</li>
+      <li><b>AI Video Highlights:</b> Automatically clip goal and wicket video highlights from turf cameras.</li>
+      <li><b>Multi-Turf Portal:</b> Scaling platform support to hundreds of sports turfs across multiple cities.</li>
+    </ul>
+    <div class="footer">TurfArena Presentation • Slide 5 of 5</div>
+  </div>
+
+</body>
+</html>
